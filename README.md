@@ -4856,7 +4856,7 @@
     "Rave Demon Bonnie": {
         "Type": "Cone AOE",
         "Image": "rbxassetid://100372638867635",
-        "Rarity": "Nightmare",
+        "Rarity": "Secret",
         "PlacePrice": 12500,
         "Offset": 0.7,
         "Max": 2,
