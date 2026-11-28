@@ -5862,7 +5862,7 @@
     "Dark Frostbear": {
         "Type": "Cone AOE Slow + Passive",
         "Image": "rbxassetid://79281029634533",
-        "Rarity": "Secret",
+        "Rarity": "Forgotten",
         "PlacePrice": 400,
         "Offset": 0.25,
         "Max": 3,
