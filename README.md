@@ -4881,19 +4881,19 @@
             {
                 "Price": 10000,
                 "Range": 20,
-                "Damage": 2500,
+                "Damage": 3500,
                 "Cooldown": 1
             },
             {
                 "Price": 12500,
                 "Range": 25,
-                "Damage": 3000,
+                "Damage": 5000,
                 "Cooldown": 1
             },
             {
                 "Price": 15000,
                 "Range": 30,
-                "Damage": 3750,
+                "Damage": 7000,
                 "Cooldown": 1
             }
         ]
