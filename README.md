@@ -5900,7 +5900,7 @@
             {
                 "Price": 800,
                 "Range": 27,
-                "Damage": 750,
+                "Damage": 1000,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 1
