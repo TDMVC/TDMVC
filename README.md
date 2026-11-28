@@ -6013,8 +6013,8 @@
                 "Price": 0,
                 "Range": 25,
                 "Damage": 0,
-                "Cooldown": 0.25,
-                "CooldownBoost": 1.75,
+                "Cooldown": 0.5,
+                "CooldownBoost": 1.35,
                 "Slow": 0.60,
                 "SlowTime": 1
             },
@@ -6022,8 +6022,8 @@
                 "Price": 1400,
                 "Range": 25,
                 "Damage": 0,
-                "Cooldown": 0.25,
-                "CooldownBoost": 1.65,
+                "Cooldown": 0.5,
+                "CooldownBoost": 1.4,
                 "Slow": 0.60,
                 "SlowTime": 1
             },
@@ -6031,8 +6031,8 @@
                 "Price": 1500,
                 "Range": 25,
                 "Damage": 0,
-                "Cooldown": 0.25,
-                "CooldownBoost": 1.6,
+                "Cooldown": 0.5,
+                "CooldownBoost": 1.45,
                 "Slow": 0.60,
                 "SlowTime": 1
             },
@@ -6040,7 +6040,7 @@
                 "Price": 1700,
                 "Range": 25,
                 "Damage": 0,
-                "Cooldown": 0.25,
+                "Cooldown": 0.5,
                 "CooldownBoost": 1.5,
                 "Slow": 0.60,
                 "SlowTime": 1
