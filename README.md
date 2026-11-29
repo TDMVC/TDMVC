@@ -6352,6 +6352,54 @@
       }
     ]
   },
+  "Frostbite Freddy": {
+        "Type": "Pierce Spread + Slow",
+        "Image": "rbxassetid://105411536427656",
+        "Rarity": "Apex",
+        "PlacePrice": 30000,
+        "Offset": 0.65,
+        "Max": 1,
+        "Passive": {"Name": "Snowstorm", "Description": "All enemies in range get slowed by 65%."},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30,
+                "Damage": 50000,
+                "Cooldown": 2.5,
+                "Slow": 0.35,
+                "SlowTime": 4
+            },
+            {
+                "Price": 50000,
+                "Range": 34,
+                "Damage": 62000,
+                "Cooldown": 2.4,
+                "Slow": 0.35,
+                "SlowTime": 4
+            },
+            {
+                "Price": 60000,
+                "Range": 37,
+                "Damage": 70000,
+                "Cooldown": 2.2,
+                "Slow": 0.35,
+                "SlowTime": 4
+            },
+            {
+                "Price": 75000,
+                "Range": 40,
+                "Damage": 80000,
+                "Cooldown": 2,
+                "Slow": 0.35,
+                "SlowTime": 4
+            }
+        ]
+    },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
