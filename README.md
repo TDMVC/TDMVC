@@ -1630,7 +1630,7 @@
   },
   "Vampire Chica": {
     "Type": "Splash",
-    "Image": "rbxassetid://123599032936167",
+    "Image": "rbxassetid://87829631350275",
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
     "Max": 1,
