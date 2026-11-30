@@ -1488,24 +1488,24 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 20,
+        "Range": 22,
         "Damage": 2500,
         "Cooldown": 3
       },
       {
-        "Price": 999,
+        "Price": 1111,
         "Range": 23,
         "Damage": 4250,
         "Cooldown": 3
       },
       {
-        "Price": 1111,
+        "Price": 1666,
         "Range": 25,
         "Damage": 6500,
         "Cooldown": 2.5
       },
       {
-        "Price": 1666,
+        "Price": 2777,
         "Range": 30,
         "Damage": 7000,
         "Cooldown": 2
