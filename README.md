@@ -1476,9 +1476,9 @@
   },
     "Demon Freddy": {
     "Type": "???",
-    "Image": "rbxassetid://122296021370620",
+    "Image": "rbxassetid://136958919581602",
     "Rarity": "Limited",
-    "PlacePrice": 6666,
+    "PlacePrice": 666,
     "Max": 1,
     "hitboxOffset": {
       "X": 0,
@@ -1488,27 +1488,27 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 11,
+        "Range": 34,
         "Damage": 9250,
-        "Cooldown": 6
-      },
-      {
-        "Price": 12222,
-        "Range": 13,
-        "Damage": 10000,
-        "Cooldown": 5
-      },
-      {
-        "Price": 24444,
-        "Range": 17,
-        "Damage": 10000,
         "Cooldown": 4
       },
       {
-        "Price": 48888,
-        "Range": 22,
+        "Price": 777,
+        "Range": 38,
+        "Damage": 10000,
+        "Cooldown": 3
+      },
+      {
+        "Price": 888,
+        "Range": 42,
+        "Damage": 10000,
+        "Cooldown": 2
+      },
+      {
+        "Price": 999,
+        "Range": 45,
         "Damage": 12500,
-        "Cooldown": 2.5
+        "Cooldown": 1.5
       }
     ]
   },
