@@ -689,7 +689,7 @@
     ]
   },
   "Valkyrie Prime": {
-        "Type": "Continuous",
+        "Type": "Pierce",
         "Image": "rbxassetid://136035340656184",
         "Rarity": "Nightmare",
         "PlacePrice": 100000,
@@ -704,31 +704,31 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 1000,
+                "Damage": 750,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 100000,
+                "Range": 25,
+                "Damage": 1875,
                 "Cooldown": 0.25
             },
             {
                 "Price": 125000,
-                "Range": 25,
-                "Damage": 2500,
+                "Range": 30,
+                "Damage": 3750,
                 "Cooldown": 0.25
             },
             {
                 "Price": 150000,
-                "Range": 30,
-                "Damage": 5000,
+                "Range": 35,
+                "Damage": 5625,
                 "Cooldown": 0.25
             },
             {
                 "Price": 175000,
-                "Range": 35,
-                "Damage": 7500,
-                "Cooldown": 0.25
-            },
-            {
-                "Price": 200000,
                 "Range": 40,
-                "Damage": 10000,
+                "Damage": 7500,
                 "Cooldown": 0.25
             }
         ]
