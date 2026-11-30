@@ -1507,8 +1507,8 @@
       {
         "Price": 2777,
         "Range": 30,
-        "Damage": 7000,
-        "Cooldown": 2
+        "Damage": 8777,
+        "Cooldown": 2.5
       }
     ]
   },
