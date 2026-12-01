@@ -3478,37 +3478,37 @@
       "Price": 0,
       "Range": 15,
       "Damage": 500,
-      "SummonTime": 5,
+      "SummonTime": 3,
       "Unit": "Helper Freddle",
       "Health": 500,
-      "Cooldown": 7
+      "Cooldown": 1
     },
     {
       "Price": 500,
       "Range": 15,
-      "Damage": 1000,
-      "SummonTime": 5,
+      "Damage": 600,
+      "SummonTime": 3,
       "Unit": "Helper Freddle",
       "Health": 1000,
-      "Cooldown": 5
+      "Cooldown": 1
     },
     {
       "Price": 1500,
       "Range": 15,
-      "Damage": 2000,
-      "SummonTime": 5,
+      "Damage": 750,
+      "SummonTime": 3,
       "Unit": "Helper Freddle",
-      "Health": 2000,
-      "Cooldown": 5
+      "Health": 1500,
+      "Cooldown": 1
     },
     {
       "Price": 2500,
       "Range": 15,
-      "Damage": 3000,
-      "SummonTime": 5,
+      "Damage": 1000,
+      "SummonTime": 3,
       "Unit": "Helper Freddle",
-      "Health": 3000,
-      "Cooldown": 5
+      "Health": 2000,
+      "Cooldown": 1
     }
   ]
 },
