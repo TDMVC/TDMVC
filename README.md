@@ -6478,6 +6478,49 @@
       }
     ]
   },
+    "Jar Of Cookies": {
+    "Type": "Support",
+    "Image": "rbxassetid://88867225501029",
+    "Rarity": "Nightmare",
+    "PlacePrice": 300,
+    "NoEnemyAttack": true,
+    "Max": 2,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 15,
+        "Damage": 0,
+        "Cooldown": 1,
+        "DamageBoost": 1.22
+      },
+      {
+        "Price": 500,
+        "Range": 15,
+        "Damage": 0,
+        "Cooldown": 1,
+        "DamageBoost": 1.35
+      },
+      {
+        "Price": 750,
+        "Range": 15,
+        "Damage": 0,
+        "Cooldown": 1,
+        "DamageBoost": 1.42
+      },
+      {
+        "Price": 900,
+        "Range": 15,
+        "Damage": 0,
+        "Cooldown": 1,
+        "DamageBoost": 1.50
+      }
+    ]
+  },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
