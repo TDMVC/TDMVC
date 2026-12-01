@@ -6400,50 +6400,11 @@
             }
         ]
     },
-    "Yeti Oni Bonnie": {
-    "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Uncommon",
-    "PlacePrice": 300,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 20,
-        "Cooldown": 1.01
-      },
-      {
-        "Price": 500,
-        "Range": 12,
-        "Damage": 25,
-        "Cooldown": 1
-      },
-      {
-        "Price": 750,
-        "Range": 14,
-        "Damage": 30,
-        "Cooldown": 1
-      },
-      {
-        "Price": 1250,
-        "Range": 15,
-        "Damage": 30,
-        "Cooldown": 0.75
-      }
-    ]
-  },
   "Yeti Oni Bonnie": {
-    "Type": "Single",
+    "Type": "AOE",
     "Image": "rbxassetid://105617827932891",
     "Rarity": "Apex",
-    "PlacePrice": 300,
+    "PlacePrice": 5000,
     "Max": 8,
     "Offset": 0.3,
     "hitboxOffset": {
@@ -6454,27 +6415,27 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 10,
-        "Damage": 20,
-        "Cooldown": 1.01
+        "Range": 25,
+        "Damage": 27500,
+        "Cooldown": 1.00
       },
       {
         "Price": 500,
-        "Range": 12,
-        "Damage": 25,
-        "Cooldown": 1
+        "Range": 30,
+        "Damage": 42500,
+        "Cooldown": 0.75
       },
       {
         "Price": 750,
-        "Range": 14,
-        "Damage": 30,
-        "Cooldown": 1
+        "Range": 44,
+        "Damage": 55000,
+        "Cooldown": 0.50
       },
       {
         "Price": 1250,
-        "Range": 15,
-        "Damage": 30,
-        "Cooldown": 0.75
+        "Range": 55,
+        "Damage": 60000,
+        "Cooldown": 0.25
       }
     ]
   },
