@@ -2939,7 +2939,7 @@
   },
   "The Hallow": {
     "Type": "???",
-    "Image": "rbxassetid://115164895793220",
+    "Image": "rbxassetid://72142829151886",
     "Rarity": "Limited",
     "PlacePrice": 99999,
     "Offset": 0,
