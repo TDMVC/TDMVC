@@ -4353,7 +4353,7 @@
       {
         "Price": 0,
         "Range": 16,
-        "Damage": 25,
+        "Damage": 75,
         "Cooldown": 0.07,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
@@ -4363,7 +4363,7 @@
       {
         "Price": 12500,
         "Range": 20,
-        "Damage": 30,
+        "Damage": 100,
         "Cooldown": 0.07,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
@@ -4373,7 +4373,7 @@
       {
         "Price": 17500,
         "Range": 25,
-        "Damage": 30,
+        "Damage": 125,
         "Cooldown": 0.07,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
@@ -4383,7 +4383,7 @@
       {
         "Price": 30000,
         "Range": 30,
-        "Damage": 35,
+        "Damage": 150,
         "Cooldown": 0.07,
         "ChargeLength": 2,
         "RechargeLength": 5,
@@ -4393,7 +4393,7 @@
       {
         "Price": 50000,
         "Range": 35,
-        "Damage": 50,
+        "Damage": 200,
         "Cooldown": 0.05,
         "ChargeLength": 2,
         "RechargeLength": 5,
