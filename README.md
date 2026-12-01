@@ -4353,8 +4353,8 @@
       {
         "Price": 0,
         "Range": 16,
-        "Damage": 75,
-        "Cooldown": 0.07,
+        "Damage": 275,
+        "Cooldown": 0.25,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
         "Slow": 0.5,
@@ -4363,8 +4363,8 @@
       {
         "Price": 12500,
         "Range": 20,
-        "Damage": 100,
-        "Cooldown": 0.07,
+        "Damage": 350,
+        "Cooldown": 0.25,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
         "Slow": 0.3,
@@ -4373,8 +4373,8 @@
       {
         "Price": 17500,
         "Range": 25,
-        "Damage": 125,
-        "Cooldown": 0.07,
+        "Damage": 435,
+        "Cooldown": 0.25,
         "ChargeLength": 2.5,
         "RechargeLength": 5,
         "Slow": 0.25,
@@ -4383,8 +4383,8 @@
       {
         "Price": 30000,
         "Range": 30,
-        "Damage": 150,
-        "Cooldown": 0.07,
+        "Damage": 525,
+        "Cooldown": 0.25,
         "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.15,
@@ -4393,8 +4393,8 @@
       {
         "Price": 50000,
         "Range": 35,
-        "Damage": 200,
-        "Cooldown": 0.05,
+        "Damage": 1000,
+        "Cooldown": 0.25,
         "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.08,
@@ -5311,28 +5311,28 @@
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 1,
-                "CooldownBoost": 0.8
+                "CooldownBoost": 0.9
             },
             {
                 "Price": 1200,
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 1,
-                "CooldownBoost": 0.75
+                "CooldownBoost": 0.8
             },
             {
                 "Price": 1600,
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 1,
-                "CooldownBoost": 0.6
+                "CooldownBoost": 0.75
             },
             {
                 "Price": 2000,
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 1,
-                "CooldownBoost": 0.5
+                "CooldownBoost": 0.6
             }
         ]
     },
@@ -5664,14 +5664,14 @@
             {
                 "Price": 40000,
                 "Range": 34,
-                "Damage": 1900,
-                "Cooldown": 0.23
+                "Damage": 2050,
+                "Cooldown": 0.25
             },
             {
                 "Price": 50000,
                 "Range": 35,
-                "Damage": 3000,
-                "Cooldown": 0.2
+                "Damage": 3750,
+                "Cooldown": 0.25
             }
         ]
     },
@@ -6188,34 +6188,34 @@
         },
         "Upgrades": [
             {
-                "Price": 400,
+                "Price": 600,
                 "Range": 25,
-                "Damage": 40,
-                "Cooldown": 0.05
+                "Damage": 200,
+                "Cooldown": 0.25
             },
             {
-                "Price": 500,
+                "Price": 690,
                 "Range": 30,
-                "Damage": 60,
-                "Cooldown": 0.05
+                "Damage": 300,
+                "Cooldown": 0.25
             },
             {
                 "Price": 670,
                 "Range": 32,
-                "Damage": 80,
-                "Cooldown": 0.05
+                "Damage": 400,
+                "Cooldown": 0.25
             },
             {
                 "Price": 777,
                 "Range": 34,
-                "Damage": 100,
-                "Cooldown": 0.05
+                "Damage": 500,
+                "Cooldown": 0.25
             },
             {
                 "Price": 1200,
                 "Range": 38,
-                "Damage": 125,
-                "Cooldown": 0.05
+                "Damage": 625,
+                "Cooldown": 0.25
             }
         ]
     },
