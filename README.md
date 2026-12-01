@@ -1765,12 +1765,12 @@
     "Type": "AOE",
     "Image": "rbxassetid://71876084991999",
     "Rarity": "Nightmare",
-    "PlacePrice": 15000,
+    "PlacePrice": 20000,
     "Offset": 0,
     "Max": 2,
     "Passive": {
       "Name": "Frightful Terror",
-      "Description": "Burns enemies at 25% over 1 second and stuns enemies for 0.5 seconds"
+      "Description": "Burns enemies at 30% over 2 seconds"
     },
     "hitboxOffset": {
       "X": 0,
@@ -1781,31 +1781,31 @@
       {
         "Price": 0,
         "Range": 18,
-        "Damage": 3000,
+        "Damage": 6000,
         "Cooldown": 2
       },
       {
         "Price": 20000,
         "Range": 20,
-        "Damage": 2000,
+        "Damage": 9000,
         "Cooldown": 2
       },
       {
         "Price": 25000,
-        "Range": 21,
-        "Damage": 2500,
+        "Range": 22,
+        "Damage": 12500,
         "Cooldown": 2
       },
       {
         "Price": 30000,
-        "Range": 22,
-        "Damage": 4000,
+        "Range": 25,
+        "Damage": 15000,
         "Cooldown": 2
       },
       {
         "Price": 35000,
-        "Range": 25,
-        "Damage": 5000,
+        "Range": 29,
+        "Damage": 20000,
         "Cooldown": 1.5
       }
     ]
