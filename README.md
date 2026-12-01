@@ -6441,8 +6441,8 @@
   },
   "Yeti Oni Bonnie": {
     "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Uncommon",
+    "Image": "rbxassetid://105617827932891",
+    "Rarity": "Apex",
     "PlacePrice": 300,
     "Max": 8,
     "Offset": 0.3,
