@@ -4135,25 +4135,25 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 15,
+        "Damage": 75,
         "Cooldown": 0.05
       },
       {
         "Price": 5000,
         "Range": 17,
-        "Damage": 30,
+        "Damage": 150,
         "Cooldown": 0.05
       },
       {
         "Price": 6000,
         "Range": 20,
-        "Damage": 50,
+        "Damage": 225,
         "Cooldown": 0.05
       },
       {
         "Price": 7000,
         "Range": 25,
-        "Damage": 75,
+        "Damage": 300,
         "Cooldown": 0.05
       }
     ]
