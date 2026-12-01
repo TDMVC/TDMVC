@@ -185,15 +185,15 @@
         "Cooldown": 0.25
       },
       {
-        "Price": 40000,
+        "Price": 50000,
         "Range": 25,
         "Damage": 1000,
         "Cooldown": 0.25
       },
       {
-        "Price": 50000,
+        "Price": 100000,
         "Range": 30,
-        "Damage": 1500,
+        "Damage": 2250,
         "Cooldown": 0.25
       }
     ]
@@ -984,19 +984,19 @@
       {
         "Price": 45000,
         "Range": 29,
-        "Damage": 450,
+        "Damage": 750,
         "Cooldown": 0.25
       },
       {
         "Price": 60000,
         "Range": 32,
-        "Damage": 750,
+        "Damage": 1000,
         "Cooldown": 0.25
       },
       {
         "Price": 75000,
         "Range": 35,
-        "Damage": 1000,
+        "Damage": 1750,
         "Cooldown": 0.25
       }
     ]
@@ -1493,13 +1493,13 @@
         "Cooldown": 3
       },
       {
-        "Price": 1111,
+        "Price": 1777,
         "Range": 23,
         "Damage": 4250,
         "Cooldown": 3
       },
       {
-        "Price": 2222,
+        "Price": 3333,
         "Range": 25,
         "Damage": 6500,
         "Cooldown": 2.5
@@ -5863,7 +5863,7 @@
         "Type": "Cone AOE Slow + Passive",
         "Image": "rbxassetid://79281029634533",
         "Rarity": "Forgotten",
-        "PlacePrice": 400,
+        "PlacePrice": 500,
         "Offset": 0.25,
         "Max": 3,
         "Passive": {"Name": "Icicles", "Description": "Enemies hit by attacks proc a 50% AOE slow."},
@@ -5882,7 +5882,7 @@
                 "SlowTime": 1
             },
             {
-                "Price": 500,
+                "Price": 800,
                 "Range": 24,
                 "Damage": 850,
                 "Cooldown": 0.5,
@@ -5890,7 +5890,7 @@
                 "SlowTime": 1
             },
             {
-                "Price": 600,
+                "Price": 1100,
                 "Range": 26,
                 "Damage": 1000,
                 "Cooldown": 0.5,
@@ -5898,7 +5898,7 @@
                 "SlowTime": 1
             },
             {
-                "Price": 800,
+                "Price": 1800,
                 "Range": 27,
                 "Damage": 1250,
                 "Cooldown": 0.5,
