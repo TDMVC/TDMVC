@@ -5876,8 +5876,8 @@
             {
                 "Price": 0,
                 "Range": 22,
-                "Damage": 700,
-                "Cooldown": 1.2,
+                "Damage": 1000,
+                "Cooldown": 1,
                 "Slow": 0.5,
                 "SlowTime": 1
             },
@@ -5885,7 +5885,7 @@
                 "Price": 500,
                 "Range": 24,
                 "Damage": 850,
-                "Cooldown": 1.1,
+                "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 1
             },
@@ -5893,14 +5893,14 @@
                 "Price": 600,
                 "Range": 26,
                 "Damage": 1000,
-                "Cooldown": 1,
+                "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 1
             },
             {
                 "Price": 800,
                 "Range": 27,
-                "Damage": 1000,
+                "Damage": 1250,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 1
