@@ -6190,31 +6190,31 @@
             {
                 "Price": 2000,
                 "Range": 25,
-                "Damage": 120,
-                "Cooldown": 1
+                "Damage": 40,
+                "Cooldown": 0.05
             },
             {
                 "Price": 3000,
                 "Range": 30,
-                "Damage": 130,
-                "Cooldown": 0.4
+                "Damage": 60,
+                "Cooldown": 0.05
             },
             {
                 "Price": 4000,
                 "Range": 32,
-                "Damage": 150,
-                "Cooldown": 0.3
+                "Damage": 80,
+                "Cooldown": 0.05
             },
             {
                 "Price": 5000,
                 "Range": 34,
-                "Damage": 180,
-                "Cooldown": 0.2
+                "Damage": 100,
+                "Cooldown": 0.05
             },
             {
                 "Price": 6000,
                 "Range": 38,
-                "Damage": 225,
+                "Damage": 125,
                 "Cooldown": 0.05
             }
         ]
