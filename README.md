@@ -40,9 +40,9 @@
   },
   "Snorkeler Withered Bonnie": {
     "Type": "Single",
-    "Image": "rbxassetid://98332995917393",
+    "Image": "rbxassetid://81157330440052",
     "Rarity": "Secret",
-    "PlacePrice": 10000,
+    "PlacePrice": 5000,
     "Max": 2,
     "hitboxOffset": {
       "X": 0,
@@ -117,7 +117,7 @@
   },
   "Bukavac Mangle": {
     "Type": "AOE",
-    "Image": "rbxassetid://138114871531482",
+    "Image": "rbxassetid://133013106848712",
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
     "Max": 1,
@@ -1477,7 +1477,7 @@
     "Demon Freddy": {
     "Type": "???",
     "Image": "rbxassetid://136958919581602",
-    "Rarity": "Limited",
+    "Rarity": "Forgotten",
     "PlacePrice": 666,
     "Max": 1,
     "hitboxOffset": {
