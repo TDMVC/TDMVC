@@ -6178,7 +6178,7 @@
         "Passive": {"Name": "Glithced Slownes", "Description": "Slows Enemies by 50%"},
         "Image": "rbxassetid://108369173193310",
         "Rarity": "Nightmare",
-        "PlacePrice": 1500,
+        "PlacePrice": 777,
         "Offset": -1,
         "Max": 2,
         "hitboxOffset": {
@@ -6188,31 +6188,31 @@
         },
         "Upgrades": [
             {
-                "Price": 2000,
+                "Price": 400,
                 "Range": 25,
                 "Damage": 40,
                 "Cooldown": 0.05
             },
             {
-                "Price": 3000,
+                "Price": 500,
                 "Range": 30,
                 "Damage": 60,
                 "Cooldown": 0.05
             },
             {
-                "Price": 4000,
+                "Price": 670,
                 "Range": 32,
                 "Damage": 80,
                 "Cooldown": 0.05
             },
             {
-                "Price": 5000,
+                "Price": 777,
                 "Range": 34,
                 "Damage": 100,
                 "Cooldown": 0.05
             },
             {
-                "Price": 6000,
+                "Price": 1200,
                 "Range": 38,
                 "Damage": 125,
                 "Cooldown": 0.05
