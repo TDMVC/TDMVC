@@ -3983,7 +3983,7 @@
         "Price": 25000,
         "Range": 30,
         "Damage": 12500,
-        "Cooldown": 1.5
+        "Cooldown": 1.7
       }
     ]
   },
