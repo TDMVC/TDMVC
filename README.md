@@ -1767,7 +1767,7 @@
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
     "Offset": 0,
-    "Max": 2,
+    "Max": 1,
     "Passive": {
       "Name": "Frightful Terror",
       "Description": "Burns enemies at 30% over 2 seconds"
@@ -2557,27 +2557,27 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 15,
-        "Damage": 150,
+        "Range": 19,
+        "Damage": 250,
         "Cooldown": 2.5
       },
       {
         "Price": 250,
-        "Range": 18,
-        "Damage": 175,
-        "Cooldown": 2
+        "Range": 22,
+        "Damage": 300,
+        "Cooldown": 1.5
       },
       {
         "Price": 400,
-        "Range": 22,
-        "Damage": 200,
-        "Cooldown": 2
+        "Range": 23,
+        "Damage": 400,
+        "Cooldown": 1
       },
       {
         "Price": 550,
-        "Range": 25,
-        "Damage": 250,
-        "Cooldown": 2
+        "Range": 26,
+        "Damage": 550,
+        "Cooldown": 1
       }
     ]
   },
