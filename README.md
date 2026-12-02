@@ -2547,8 +2547,8 @@
     "Type": "Splash",
     "Image": "rbxassetid://18363537562",
     "Rarity": "Secret",
-    "PlacePrice": 800,
-    "Max": 4,
+    "PlacePrice": 200,
+    "Max": 8,
     "hitboxOffset": {
       "X": 0,
       "Y": 0,
@@ -2562,19 +2562,19 @@
         "Cooldown": 2.5
       },
       {
-        "Price": 1400,
+        "Price": 250,
         "Range": 18,
         "Damage": 175,
         "Cooldown": 2
       },
       {
-        "Price": 1800,
+        "Price": 400,
         "Range": 22,
         "Damage": 200,
         "Cooldown": 2
       },
       {
-        "Price": 2400,
+        "Price": 550,
         "Range": 25,
         "Damage": 250,
         "Cooldown": 2
@@ -3964,7 +3964,7 @@
       {
         "Price": 0,
         "Range": 18,
-        "Damage": 500,
+        "Damage": 4500,
         "Cooldown": 2
       },
       {
@@ -4815,7 +4815,7 @@
         "Rarity": "Nightmare",
         "PlacePrice": 8000,
         "Offset": 1.5,
-        "Max": 3,
+        "Max": 2,
         "Passive": {"Name": "Pirate's Grasp", "Description": "Enemies hit by attacks are slowed by 60%"},
         "hitboxOffset": {
             "X": 0,
@@ -4826,29 +4826,29 @@
             {
                 "Price": 0,
                 "Range": 22,
-                "Damage": 150,
-                "Cooldown": 0.05,
+                "Damage": 750,
+                "Cooldown": 0.25,
                 "Slow": 0.4
             },
             {
                 "Price": 12500,
                 "Range": 24,
-                "Damage": 200,
-                "Cooldown": 0.05,
+                "Damage": 1000,
+                "Cooldown": 0.25,
                 "Slow": 0.4
             },
             {
                 "Price": 15000,
                 "Range": 27,
-                "Damage": 250,
-                "Cooldown": 0.05,
+                "Damage": 1250,
+                "Cooldown": 0.25,
                 "Slow": 0.4
             },
             {
                 "Price": 20000,
-                "Range": 30,
-                "Damage": 300,
-                "Cooldown": 0.05,
+                "Range": 33,
+                "Damage": 2000,
+                "Cooldown": 0.25,
                 "Slow": 0.4
             }
         ]
@@ -5852,8 +5852,8 @@
             {
                 "Price": 50000,
                 "Range": 35,
-                "Damage": 17500,
-                "Cooldown": 1,
+                "Damage": 14500,
+                "Cooldown": 1.2,
                 "Slow": 0.35,
                 "SlowTime": 1
             }
