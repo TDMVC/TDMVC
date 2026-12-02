@@ -6401,11 +6401,12 @@
         ]
     },
   "Yeti Oni Bonnie": {
-    "Type": "Cone AOE",
+    "Type": "Cone AOE + Summon",
     "Image": "rbxassetid://105617827932891",
     "Rarity": "Apex",
     "PlacePrice": 50000,
     "Max": 1,
+    "Passive": {"Name": "Winter Fall", "Description": "Slows Enemies by 55%"},
     "Offset": 0.3,
     "hitboxOffset": {
       "X": 0,
