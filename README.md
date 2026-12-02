@@ -6401,11 +6401,11 @@
         ]
     },
   "Yeti Oni Bonnie": {
-    "Type": "AOE",
+    "Type": "Cone AOE",
     "Image": "rbxassetid://105617827932891",
     "Rarity": "Apex",
-    "PlacePrice": 5000,
-    "Max": 8,
+    "PlacePrice": 50000,
+    "Max": 1,
     "Offset": 0.3,
     "hitboxOffset": {
       "X": 0,
