@@ -689,7 +689,7 @@
     ]
   },
   "Valkyrie Prime": {
-        "Type": "Pierce",
+        "Type": "Pierce Spread",
         "Image": "rbxassetid://136035340656184",
         "Rarity": "Nightmare",
         "PlacePrice": 100000,
