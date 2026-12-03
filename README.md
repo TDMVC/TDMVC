@@ -728,7 +728,7 @@
             {
                 "Price": 175000,
                 "Range": 40,
-                "Damage": 10125,
+                "Damage": 10500,
                 "Cooldown": 0.25
             }
         ]
