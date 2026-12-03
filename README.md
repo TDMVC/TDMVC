@@ -6483,6 +6483,67 @@
       }
     ]
   },
+  "Hydra Mangle": {
+        "Type": "Charge AOE Burn",
+        "Image": "rbxassetid://78092879730354",
+        "Rarity": "Secret",
+        "PlacePrice": 20000,
+        "Offset": 0,
+        "Max": 3,
+        "Passive": {"Name": "Burn", "Description": "Burns enemies"},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 100,
+                "Burn": 25,
+                "BurnTime": 2,
+                "Cooldown": 0.1,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 25000,
+                "Range": 22,
+                "Damage": 125,
+                "Burn": 25,
+                "BurnTime": 2,
+                "Cooldown": 0.1,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 30000,
+                "Range": 24,
+                "Damage": 150,
+                "Burn": 25,
+                "BurnTime": 2,
+                "Cooldown": 0.1,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 35000,
+                "Range": 25,
+                "Damage": 175,
+                "Burn": 25,
+                "BurnTime": 2,
+                "Cooldown": 0.1,
+                "ChargeTime": 2
+            } ,
+             {
+                "Price": 40000,
+                "Range": 27,
+                "Damage": 200,
+                "Burn": 25,
+                "BurnTime": 2,
+                "Cooldown": 0.1,
+                "ChargeTime": 2
+            }
+        ]
+    },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
