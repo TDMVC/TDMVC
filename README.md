@@ -6592,46 +6592,46 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 100,
+                "Damage": 250,
                 "Burn": 25,
                 "BurnTime": 2,
-                "Cooldown": 0.1,
+                "Cooldown": 0.25,
                 "ChargeTime": 2
             },
             {
                 "Price": 25000,
                 "Range": 22,
-                "Damage": 125,
+                "Damage": 313,
                 "Burn": 25,
                 "BurnTime": 2,
-                "Cooldown": 0.1,
+                "Cooldown": 0.25,
                 "ChargeTime": 2
             },
             {
                 "Price": 30000,
                 "Range": 24,
-                "Damage": 150,
+                "Damage": 375,
                 "Burn": 25,
                 "BurnTime": 2,
-                "Cooldown": 0.1,
+                "Cooldown": 0.25,
                 "ChargeTime": 2
             },
             {
                 "Price": 35000,
                 "Range": 25,
-                "Damage": 175,
+                "Damage": 440,
                 "Burn": 25,
                 "BurnTime": 2,
-                "Cooldown": 0.1,
+                "Cooldown": 0.25,
                 "ChargeTime": 2
             } ,
              {
                 "Price": 40000,
                 "Range": 27,
-                "Damage": 200,
+                "Damage": 500,
                 "Burn": 25,
                 "BurnTime": 2,
-                "Cooldown": 0.1,
+                "Cooldown": 0.25,
                 "ChargeTime": 2
             }
         ]
