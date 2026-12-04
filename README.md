@@ -6440,32 +6440,32 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 30,
-                "Damage": 50000,
+                "Range": 25,
+                "Damage": 27500,
                 "Cooldown": 2.5,
                 "Slow": 0.35,
                 "SlowTime": 4
             },
             {
                 "Price": 50000,
-                "Range": 34,
-                "Damage": 62000,
+                "Range": 28,
+                "Damage": 32000,
                 "Cooldown": 2.4,
                 "Slow": 0.35,
                 "SlowTime": 4
             },
             {
                 "Price": 60000,
-                "Range": 37,
-                "Damage": 70000,
+                "Range": 32,
+                "Damage": 45000,
                 "Cooldown": 2.2,
                 "Slow": 0.35,
                 "SlowTime": 4
             },
             {
                 "Price": 75000,
-                "Range": 40,
-                "Damage": 80000,
+                "Range": 35,
+                "Damage": 60000,
                 "Cooldown": 2,
                 "Slow": 0.35,
                 "SlowTime": 4
@@ -6522,7 +6522,7 @@
       {
         "Price": 200000,
         "Range": 35,
-        "Damage": 60000,
+        "Damage": 80000,
         "Cooldown": 3,
         "Unit": {
           "Apprentice Spawn": 2
