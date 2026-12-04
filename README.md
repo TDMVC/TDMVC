@@ -6465,8 +6465,8 @@
             {
                 "Price": 75000,
                 "Range": 35,
-                "Damage": 65000,
-                "Cooldown": 2,
+                "Damage": 67500,
+                "Cooldown": 1.8,
                 "Slow": 0.35,
                 "SlowTime": 4
             }
