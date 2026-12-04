@@ -5332,7 +5332,7 @@
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 0.6,
-                "CooldownBoost": 1.5
+                "CooldownBoost": 1.6
             }
         ]
     },
