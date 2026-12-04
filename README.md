@@ -6424,7 +6424,7 @@
             }
         ]
     },
-  "Yeti Oni Bonnie": {
+    "Yeti Oni Bonnie": {
     "Type": "Cone AOE + Summon",
     "Image": "rbxassetid://105617827932891",
     "Rarity": "Apex",
