@@ -6488,7 +6488,7 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 25,
+        "Range": 23,
         "Damage": 27500,
         "Cooldown": 4,
         "Unit": {
@@ -6499,7 +6499,7 @@
       },
       {
         "Price": 75000,
-        "Range": 27,
+        "Range": 25,
         "Damage": 42500,
         "Cooldown": 4,
         "Unit": {
@@ -6510,7 +6510,7 @@
       },
       {
         "Price": 150000,
-        "Range": 30,
+        "Range": 27,
         "Damage": 50000,
         "Cooldown": 4,
         "Unit": {
@@ -6521,8 +6521,8 @@
       },
       {
         "Price": 200000,
-        "Range": 35,
-        "Damage": 92500,
+        "Range": 30,
+        "Damage": 72500,
         "Cooldown": 3,
         "Unit": {
           "Apprentice Spawn": 4
