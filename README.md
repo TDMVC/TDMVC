@@ -2583,7 +2583,7 @@
         "Price": 0,
         "Range": 19,
         "Damage": 250,
-        "Cooldown": 2.5
+        "Cooldown": 2
       },
       {
         "Price": 250,
@@ -6018,54 +6018,6 @@
             }
         ]
     },
-        "Bouncer": {
-        "Type": "Cone AOE + Slow",
-        "Image": "rbxassetid://111690369757083",
-        "Rarity": "Nightmare",
-        "PlacePrice": 4000,
-        "Offset": 0.75,
-        "Max": 2,
-        "Passive": {"Name": "Chills", "Description": "Attacks slow enemies by 50%."},
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 27,
-                "Damage": 250,
-                "Cooldown": 0.1,
-                "Slow": 0.5,
-                "SlowTime": 1.5
-            },
-            {
-                "Price": 5000,
-                "Range": 30,
-                "Damage": 350,
-                "Cooldown": 0.1,
-                "Slow": 0.5,
-                "SlowTime": 1.5
-            },
-            {
-                "Price": 8000,
-                "Range": 32,
-                "Damage": 400,
-                "Cooldown": 0.1,
-                "Slow": 0.5,
-                "SlowTime": 1.5
-            },
-            {
-                "Price": 10000,
-                "Range": 35,
-                "Damage": 500,
-                "Cooldown": 0.1,
-                "Slow": 0.5,
-                "SlowTime": 1.5
-            }
-        ]
-    },
     "Frost Queen Ballora": {
         "Type": "Cooldown Boost + Passive",
         "Image": "rbxassetid://134318454455185",
@@ -6490,25 +6442,45 @@
         "Price": 0,
         "Range": 25,
         "Damage": 27500,
-        "Cooldown": 1.00
+        "Cooldown": 4,
+        "Unit": {
+          "Apprentice Spawn": 2
+        },
+        "Health": 25000,
+        "Cooldown": 8
       },
       {
-        "Price": 500,
-        "Range": 30,
+        "Price": 75000,
+        "Range": 27,
         "Damage": 42500,
-        "Cooldown": 0.75
+        "Cooldown": 4,
+        "Unit": {
+          "Apprentice Spawn": 2
+        },
+        "Health": 55000,
+        "Cooldown": 7
       },
       {
-        "Price": 750,
-        "Range": 44,
-        "Damage": 55000,
-        "Cooldown": 0.50
+        "Price": 150000,
+        "Range": 30,
+        "Damage": 50000,
+        "Cooldown": 4,
+        "Unit": {
+          "Apprentice Spawn": 2
+        },
+        "Health": 75000,
+        "Cooldown": 5
       },
       {
-        "Price": 1250,
-        "Range": 55,
+        "Price": 200000,
+        "Range": 35,
         "Damage": 60000,
-        "Cooldown": 0.25
+        "Cooldown": 3,
+        "Unit": {
+          "Apprentice Spawn": 2
+        },
+        "Health": 200000,
+        "Cooldown": 10
       }
     ]
   },
@@ -6537,21 +6509,21 @@
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.35
+        "DamageBoost": 1.28
       },
       {
         "Price": 750,
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.42
+        "DamageBoost": 1.3
       },
       {
         "Price": 900,
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.50
+        "DamageBoost": 1.36
       }
     ]
   },
