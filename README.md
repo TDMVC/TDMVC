@@ -3396,7 +3396,7 @@
         "Necro Spawn": 1,
         "Necro Spawn 2": 0
       },
-      "Health": 500,
+      "Health": 210000,
       "Cooldown": 2
     },
     {
@@ -3407,7 +3407,7 @@
         "Necro Spawn": 1,
         "Necro Spawn 2": 0
       },
-      "Health": 500,
+      "Health": 252000,
       "Cooldown": 1.6
     },
     {
@@ -3416,9 +3416,9 @@
       "Damage": 4000,
       "Unit": {
         "Necro Spawn": 1,
-        "Necro Spawn 2": 0
+        "Necro Spawn 2": 1
       },
-      "Health": 500,
+      "Health": 280000,
       "Cooldown": 1.3
     },
     {
@@ -3426,10 +3426,10 @@
       "Range": 50,
       "Damage": 5000,
       "Unit": {
-        "Necro Spawn": 1,
-        "Necro Spawn 2": 0
+        "Necro Spawn": 0,
+        "Necro Spawn 2": 2
       },
-      "Health": 50000,
+      "Health": 350000,
       "Cooldown": 1
     }
   ]
@@ -5782,7 +5782,7 @@
             {
                 "Price": 44444,
                 "Range": 35,
-                "Damage": 5500,
+                "Damage": 7500,
                 "Cooldown": 0.25
             }
         ]
