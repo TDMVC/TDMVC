@@ -6465,7 +6465,7 @@
             {
                 "Price": 75000,
                 "Range": 35,
-                "Damage": 60000,
+                "Damage": 65000,
                 "Cooldown": 2,
                 "Slow": 0.35,
                 "SlowTime": 4
@@ -6522,12 +6522,12 @@
       {
         "Price": 200000,
         "Range": 35,
-        "Damage": 80000,
+        "Damage": 92500,
         "Cooldown": 3,
         "Unit": {
-          "Apprentice Spawn": 2
+          "Apprentice Spawn": 4
         },
-        "Health": 200000,
+        "Health": 100000,
         "Cooldown": 10
       }
     ]
