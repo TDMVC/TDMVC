@@ -1633,7 +1633,11 @@
     "Image": "rbxassetid://87829631350275",
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
-    "Max": 1,
+    "Max": 2,
+    "Passive": {
+      "Name": "Bloodlust",
+      "Description": "Enemies hit by Vampire Chica's attack take 20% more damage for 1 second, and 70% bleed."
+    },
     "hitboxOffset": {
       "X": 0,
       "Y": 0,
@@ -1643,26 +1647,46 @@
       {
         "Price": 0,
         "Range": 35,
-        "Damage": 3000,
-        "Cooldown": 1
+        "Damage": 2500,
+        "Cooldown": 1,
+        "Wither": 1.2,
+        "ShinyWither": 1.2,
+        "WitherTime": 1,
+        "Bleed": 0.30,
+        "BleedTime": 1
       },
       {
         "Price": 12000,
         "Range": 38,
-        "Damage": 5000,
-        "Cooldown": 1
+        "Damage": 3500,
+        "Cooldown": 1,
+        "Wither": 1.2,
+        "ShinyWither": 1.2,
+        "WitherTime": 1,
+        "Bleed": 0.30,
+        "BleedTime": 1
       },
       {
         "Price": 25000,
         "Range": 40,
-        "Damage": 8000,
-        "Cooldown": 1
+        "Damage": 4750,
+        "Cooldown": 1,
+        "Wither": 1.2,
+        "ShinyWither": 1.2,
+        "WitherTime": 1,
+        "Bleed": 0.30,
+        "BleedTime": 1
       },
       {
         "Price": 66666,
         "Range": 42,
-        "Damage": 7500,
-        "Cooldown": 0.5
+        "Damage": 3750,
+        "Cooldown": 0.5,
+        "Wither": 1.2,
+        "ShinyWither": 1.2,
+        "WitherTime": 1,
+        "Bleed": 0.30,
+        "BleedTime": 1
       }
     ]
   },
@@ -5758,7 +5782,7 @@
             {
                 "Price": 44444,
                 "Range": 35,
-                "Damage": 7500,
+                "Damage": 5500,
                 "Cooldown": 0.25
             }
         ]
@@ -5882,26 +5906,26 @@
                 "SlowTime": 1
             },
             {
-                "Price": 800,
+                "Price": 650,
                 "Range": 24,
                 "Damage": 850,
-                "Cooldown": 0.5,
+                "Cooldown": 0.7,
                 "Slow": 0.5,
                 "SlowTime": 1
             },
             {
-                "Price": 1100,
+                "Price": 1000,
                 "Range": 26,
                 "Damage": 1000,
-                "Cooldown": 0.5,
+                "Cooldown": 0.7,
                 "Slow": 0.5,
                 "SlowTime": 1
             },
             {
-                "Price": 1800,
+                "Price": 1300,
                 "Range": 27,
                 "Damage": 1250,
-                "Cooldown": 0.5,
+                "Cooldown": 0.7,
                 "Slow": 0.5,
                 "SlowTime": 1
             }
