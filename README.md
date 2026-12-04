@@ -3426,7 +3426,7 @@
       "Range": 50,
       "Damage": 5000,
       "Unit": {
-        "Necro Spawn": 0,
+        "Necro Spawn": 1,
         "Necro Spawn 2": 2
       },
       "Health": 350000,
