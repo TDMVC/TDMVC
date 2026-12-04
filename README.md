@@ -5082,7 +5082,7 @@
                 "Range": 20,
                 "Damage": 0,
                 "Cooldown": 1,
-                "CooldownBoost": 0.86
+                "CooldownBoost": 0.5
             }
         ]
     },
