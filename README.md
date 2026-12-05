@@ -1092,26 +1092,26 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 12,
+        "Range": 16,
         "Damage": 50,
         "Cooldown": 0.25
       },
       {
-        "Price": 25000,
-        "Range": 14,
+        "Price": 15000,
+        "Range": 18,
         "Damage": 60,
         "Cooldown": 0.25
       },
       {
-        "Price": 30000,
-        "Range": 16,
-        "Damage": 75,
+        "Price": 18000,
+        "Range": 22,
+        "Damage": 125,
         "Cooldown": 0.25
       },
       {
-        "Price": 50000,
-        "Range": 18,
-        "Damage": 90,
+        "Price": 25000,
+        "Range": 25,
+        "Damage": 200,
         "Cooldown": 0.25
       }
     ]
