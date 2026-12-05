@@ -922,7 +922,7 @@
         "Type": "Splash",
         "Image": "rbxassetid://139180573868562",
         "Rarity": "Secret",
-        "PlacePrice": 15000,
+        "PlacePrice": 7000,
         "Offset": 0,
         "Max": 2,
         "hitboxOffset": {
@@ -934,26 +934,26 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 1500,
-                "Cooldown": 2
+                "Damage": 1750,
+                "Cooldown": 1.8
             },
             {
-                "Price": 20000,
+                "Price": 15000,
                 "Range": 23,
                 "Damage": 1900,
                 "Cooldown": 1.5
             },
             {
-                "Price": 25000,
+                "Price": 17500,
                 "Range": 26,
-                "Damage": 1900,
+                "Damage": 2500,
                 "Cooldown": 1
             },
             {
-                "Price": 30000,
+                "Price": 20000,
                 "Range": 30,
-                "Damage": 2500,
-                "Cooldown": 1
+                "Damage": 3500,
+                "Cooldown": 0.8
             }
         ]
     },
