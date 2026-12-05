@@ -6530,7 +6530,7 @@
   },
     "Jar Of Cookies": {
     "Type": "Support",
-    "Image": "rbxassetid://88867225501029",
+    "Image": "rbxassetid://102729943185394",
     "Rarity": "Nightmare",
     "PlacePrice": 300,
     "NoEnemyAttack": true,
