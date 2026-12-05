@@ -6494,7 +6494,7 @@
         "Unit": {
           "Apprentice Spawn": 2
         },
-        "Health": 25000,
+        "Health": 25000
       },
       {
         "Price": 75000,
@@ -6504,7 +6504,7 @@
         "Unit": {
           "Apprentice Spawn": 2
         },
-        "Health": 55000,
+        "Health": 55000
       },
       {
         "Price": 150000,
@@ -6514,7 +6514,7 @@
         "Unit": {
           "Apprentice Spawn": 2
         },
-        "Health": 75000,
+        "Health": 75000
       },
       {
         "Price": 200000,
@@ -6524,7 +6524,7 @@
         "Unit": {
           "Apprentice Spawn": 4
         },
-        "Health": 100000,
+        "Health": 100000
       }
     ]
   },
