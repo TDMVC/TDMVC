@@ -6495,7 +6495,6 @@
           "Apprentice Spawn": 2
         },
         "Health": 25000,
-        "Cooldown": 8
       },
       {
         "Price": 75000,
@@ -6506,7 +6505,6 @@
           "Apprentice Spawn": 2
         },
         "Health": 55000,
-        "Cooldown": 7
       },
       {
         "Price": 150000,
@@ -6517,7 +6515,6 @@
           "Apprentice Spawn": 2
         },
         "Health": 75000,
-        "Cooldown": 5
       },
       {
         "Price": 200000,
@@ -6528,7 +6525,6 @@
           "Apprentice Spawn": 4
         },
         "Health": 100000,
-        "Cooldown": 10
       }
     ]
   },
