@@ -6633,11 +6633,12 @@
         ]
     },
     "Valky": {
-    "Type": "Single",
+    "Type": "Cawwot",
     "Image": "rbxassetid://135174496456366",
-    "Rarity": "Secret",
-    "PlacePrice": 5000,
+    "Rarity": "Nightmare",
+    "PlacePrice": 11111,
     "Max": 2,
+    "Passive": {"Name": "Cawwot", "Description": "She Loves Carrot :3"},
     "hitboxOffset": {
       "X": 0,
       "Y": 0,
@@ -6648,27 +6649,33 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 500,
-        "Cooldown": 0.25
+        "Damage": 10000,
+        "Cooldown": 0.1
       },
       {
         "Price": 7000,
         "Range": 20,
-        "Damage": 805,
-        "Cooldown": 0.25
+        "Damage": 23500,
+        "Cooldown": 0.1
       },
       {
         "Price": 16000,
         "Range": 25,
-        "Damage": 1125,
-        "Cooldown": 0.25
+        "Damage": 57200,
+        "Cooldown": 0.1
       },
       {
         "Price": 25000,
         "Range": 35,
-        "Damage": 1500,
-        "Cooldown": 0.25
-      }
+        "Damage": 100000,
+        "Cooldown": 0.1
+      },
+      {
+        "Price": 16000,
+        "Range": 50,
+        "Damage": 150000,
+        "Cooldown": 0.1
+              }
     ]
   },
   "Happy Snowman": {
