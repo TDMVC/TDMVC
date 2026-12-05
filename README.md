@@ -3623,7 +3623,7 @@
     "Type": "Single",
     "Image": "rbxassetid://18978153260",
     "Rarity": "Secret",
-    "PlacePrice": 5000,
+    "PlacePrice": 25000,
     "Offset": 0.7,
     "Max": 3,
     "hitboxOffset": {
@@ -3635,26 +3635,26 @@
       {
         "Price": 0,
         "Range": 20,
-        "Damage": 120,
-        "Cooldown": 0.15
+        "Damage": 800,
+        "Cooldown": 0.25
       },
       {
         "Price": 6000,
         "Range": 22,
-        "Damage": 200,
-        "Cooldown": 0.14
+        "Damage": 1300,
+        "Cooldown": 0.25
       },
       {
         "Price": 7500,
         "Range": 25,
-        "Damage": 300,
-        "Cooldown": 0.12
+        "Damage": 2000,
+        "Cooldown": 0.25
       },
       {
         "Price": 9000,
         "Range": 30,
-        "Damage": 400,
-        "Cooldown": 0.1
+        "Damage": 2350,
+        "Cooldown": 0.25
       }
     ]
   },
