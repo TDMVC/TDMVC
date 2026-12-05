@@ -575,7 +575,7 @@
         "Type": "AOE",
         "Image": "rbxassetid://115627084338568",
         "Rarity": "Secret",
-        "PlacePrice": 53000,
+        "PlacePrice": 17500,
         "Offset": 0,
         "Max": 2,
         "hitboxOffset": {
@@ -587,25 +587,25 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 250,
-                "Cooldown": 0.25
-            },
-           {
-                "Price": 58000,
-                "Range": 22,
                 "Damage": 300,
                 "Cooldown": 0.25
             },
            {
-                "Price": 63000,
-                "Range": 25,
-                "Damage": 500,
+                "Price": 17500,
+                "Range": 22,
+                "Damage": 375,
                 "Cooldown": 0.25
             },
            {
-                "Price": 66000,
+                "Price": 22500,
+                "Range": 25,
+                "Damage": 600,
+                "Cooldown": 0.25
+            },
+           {
+                "Price": 25000,
                 "Range": 28,
-                "Damage": 750,
+                "Damage": 850,
                 "Cooldown": 0.25
             }
         ]
@@ -614,7 +614,7 @@
         "Type": "Splash",
         "Image": "rbxassetid://130677986382080",
         "Rarity": "Secret",
-        "PlacePrice": 30000,
+        "PlacePrice": 5000,
         "Offset": 0,
         "Max": 3,
         "hitboxOffset": {
@@ -630,19 +630,19 @@
                 "Cooldown": 3
             },
             {
-                "Price": 35000,
+                "Price": 12500,
                 "Range": 23,
                 "Damage": 3000,
                 "Cooldown": 2.7
             },
             {
-                "Price": 40000,
+                "Price": 15000,
                 "Range": 26,
                 "Damage": 4000,
                 "Cooldown": 2.4
             },
             {
-                "Price": 50000,
+                "Price": 20000,
                 "Range": 30,
                 "Damage": 5000,
                 "Cooldown": 2
@@ -938,13 +938,13 @@
                 "Cooldown": 1.8
             },
             {
-                "Price": 15000,
+                "Price": 10000,
                 "Range": 23,
                 "Damage": 1900,
                 "Cooldown": 1.5
             },
             {
-                "Price": 17500,
+                "Price": 15000,
                 "Range": 26,
                 "Damage": 2500,
                 "Cooldown": 1
