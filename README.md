@@ -6638,7 +6638,7 @@
     "Rarity": "Nightmare",
     "PlacePrice": 11111,
     "Max": 2,
-    "Passive": {"Name": "Cawwot", "Description": "She Loves Carrot :3"},
+    "Passive": {"Name": "Cawwot", "Description": "She Loves Cawwot :3"},
     "hitboxOffset": {
       "X": 0,
       "Y": 0,
