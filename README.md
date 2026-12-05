@@ -6632,6 +6632,45 @@
             }
         ]
     },
+    "Valky": {
+    "Type": "Single",
+    "Image": "rbxassetid://135174496456366",
+    "Rarity": "Secret",
+    "PlacePrice": 5000,
+    "Max": 2,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": 0.25,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 15,
+        "Damage": 500,
+        "Cooldown": 0.25
+      },
+      {
+        "Price": 7000,
+        "Range": 20,
+        "Damage": 805,
+        "Cooldown": 0.25
+      },
+      {
+        "Price": 16000,
+        "Range": 25,
+        "Damage": 1125,
+        "Cooldown": 0.25
+      },
+      {
+        "Price": 25000,
+        "Range": 35,
+        "Damage": 1500,
+        "Cooldown": 0.25
+      }
+    ]
+  },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
