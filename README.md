@@ -6543,31 +6543,31 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 15,
+        "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.22
       },
       {
         "Price": 500,
-        "Range": 15,
+        "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.28
       },
       {
         "Price": 750,
-        "Range": 15,
+        "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.3
       },
       {
         "Price": 900,
-        "Range": 15,
+        "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.35
+        "DamageBoost": 1.345
       }
     ]
   },
