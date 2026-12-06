@@ -4693,7 +4693,7 @@
       "Range": 30,
       "Damage": 2000,
       "Cooldown": 0.25,
-      "Bleed": 0.001,
+      "Bleed": 0.0001,
       "BleedTime": 10,
       "SplashRadius": 8,
       "SplashDamage": 0.25
@@ -4703,7 +4703,7 @@
       "Range": 32,
       "Damage": 2500,
       "Cooldown": 0.25,
-      "Bleed": 0.001,
+      "Bleed": 0.0001,
       "BleedTime": 10,
       "SplashRadius": 9,
       "SplashDamage": 0.3
@@ -4713,7 +4713,7 @@
       "Range": 34,
       "Damage": 3500,
       "Cooldown": 0.25,
-      "Bleed": 0.001,
+      "Bleed": 0.0001,
       "BleedTime": 10,
       "SplashRadius": 10,
       "SplashDamage": 0.35
@@ -4723,7 +4723,7 @@
       "Range": 40,
       "Damage": 5000,
       "Cooldown": 0.25,
-      "Bleed": 0.001,
+      "Bleed": 0.0001,
       "BleedTime": 10,
       "SplashRadius": 12,
       "SplashDamage": 0.4
