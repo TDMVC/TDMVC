@@ -6624,7 +6624,7 @@
              {
                 "Price": 40000,
                 "Range": 27,
-                "Damage": 4750,
+                "Damage": 4350,
                 "Burn": 712,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
