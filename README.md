@@ -5923,7 +5923,7 @@
             },
             {
                 "Price": 1300,
-                "Range": 29,
+                "Range": 30,
                 "Damage": 1250,
                 "Cooldown": 0.65,
                 "Slow": 0.5,
