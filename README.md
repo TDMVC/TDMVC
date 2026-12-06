@@ -4677,7 +4677,7 @@
   "Rarity": "Apex",
   "PlacePrice": 20000,
   "Offset": 0.5,
-  "Max": 3,
+  "Max": 2,
   "Passive": {
     "Name": "Nuclear Fission",
     "Description": "Completely halts regen on targeted enemies"
@@ -4691,9 +4691,9 @@
     {
       "Price": 0,
       "Range": 30,
-      "Damage": 1000,
+      "Damage": 2000,
       "Cooldown": 0.25,
-      "Bleed": 0,
+      "Bleed": 0.01,
       "BleedTime": 10,
       "SplashRadius": 8,
       "SplashDamage": 0.25
@@ -4701,9 +4701,9 @@
     {
       "Price": 10000,
       "Range": 32,
-      "Damage": 1250,
+      "Damage": 2500,
       "Cooldown": 0.25,
-      "Bleed": 0,
+      "Bleed": 0.01,
       "BleedTime": 10,
       "SplashRadius": 9,
       "SplashDamage": 0.3
@@ -4711,9 +4711,9 @@
     {
       "Price": 25000,
       "Range": 34,
-      "Damage": 1875,
+      "Damage": 3500,
       "Cooldown": 0.25,
-      "Bleed": 0,
+      "Bleed": 0.01,
       "BleedTime": 10,
       "SplashRadius": 10,
       "SplashDamage": 0.35
@@ -4721,9 +4721,9 @@
     {
       "Price": 40000,
       "Range": 40,
-      "Damage": 2500,
+      "Damage": 5000,
       "Cooldown": 0.25,
-      "Bleed": 0,
+      "Bleed": 0.01,
       "BleedTime": 10,
       "SplashRadius": 12,
       "SplashDamage": 0.4
@@ -6519,12 +6519,12 @@
       {
         "Price": 200000,
         "Range": 30,
-        "Damage": 72500,
+        "Damage": 93500,
         "Cooldown": 3,
         "Unit": {
-          "Apprentice Spawn": 4
+          "Apprentice Spawn": 8
         },
-        "Health": 100000
+        "Health": 75000
       }
     ]
   },
@@ -6575,9 +6575,9 @@
         "Type": "Charge AOE Burn",
         "Image": "rbxassetid://78092879730354",
         "Rarity": "Secret",
-        "PlacePrice": 20000,
+        "PlacePrice": 45000,
         "Offset": 0,
-        "Max": 3,
+        "Max": 1,
         "Passive": {"Name": "Burn", "Description": "Burns enemies"},
         "hitboxOffset": {
             "X": 0,
@@ -6588,8 +6588,8 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 250,
-                "Burn": 25,
+                "Damage": 2000,
+                "Burn": 300,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
                 "ChargeTime": 2
@@ -6597,8 +6597,8 @@
             {
                 "Price": 25000,
                 "Range": 22,
-                "Damage": 313,
-                "Burn": 25,
+                "Damage": 2500,
+                "Burn": 375,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
                 "ChargeTime": 2
@@ -6606,8 +6606,8 @@
             {
                 "Price": 30000,
                 "Range": 24,
-                "Damage": 375,
-                "Burn": 25,
+                "Damage": 3750,
+                "Burn": 562.5,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
                 "ChargeTime": 2
@@ -6615,8 +6615,8 @@
             {
                 "Price": 35000,
                 "Range": 25,
-                "Damage": 440,
-                "Burn": 25,
+                "Damage": 4250,
+                "Burn": 637.5,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
                 "ChargeTime": 2
@@ -6624,8 +6624,8 @@
              {
                 "Price": 40000,
                 "Range": 27,
-                "Damage": 500,
-                "Burn": 25,
+                "Damage": 4750,
+                "Burn": 712,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
                 "ChargeTime": 2
