@@ -4101,7 +4101,7 @@
         "Range": 25,
         "Damage": 0,
         "Cooldown": 4,
-        "DamageBoost": 1.31
+        "DamageBoost": 1.32
       }
     ]
   },
@@ -6567,7 +6567,7 @@
         "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.345
+        "DamageBoost": 1.34735
       }
     ]
   },
