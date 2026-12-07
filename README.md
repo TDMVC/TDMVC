@@ -6519,7 +6519,7 @@
       {
         "Price": 200000,
         "Range": 30,
-        "Damage": 93500,
+        "Damage": 83000,
         "Cooldown": 3,
         "Unit": {
           "Apprentice Spawn": 8
