@@ -6615,7 +6615,7 @@
             {
                 "Price": 35000,
                 "Range": 25,
-                "Damage": 3750,
+                "Damage": 3350,
                 "Burn": 637.5,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
@@ -6623,8 +6623,8 @@
             } ,
              {
                 "Price": 40000,
-                "Range": 35,
-                "Damage": 4000,
+                "Range": 30,
+                "Damage": 3800,
                 "Burn": 712,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
