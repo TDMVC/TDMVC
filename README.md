@@ -5827,9 +5827,9 @@
             },
             {
                 "Price": 800,
-                "Range": 25,
+                "Range": 26,
                 "Damage": 850,
-                "Cooldown": 1,
+                "Cooldown": 0.8,
                 "Slow": 0.60,
                 "SlowTime": 1
             }
@@ -6059,7 +6059,7 @@
             {
                 "Price": 10000,
                 "Range": 35,
-                "Damage": 1250,
+                "Damage": 1500,
                 "Cooldown": 0.25,
                 "Slow": 0.5,
                 "SlowTime": 1.5
@@ -6198,8 +6198,8 @@
             },
             {
                 "Price": 20000,
-                "Range": 30,
-                "Damage": 6000,
+                "Range": 32,
+                "Damage": 6500,
                 "Cooldown": 0.9,
                 "Slow": 0.5,
                 "SlowTime": 1.5
@@ -6519,7 +6519,7 @@
       {
         "Price": 200000,
         "Range": 30,
-        "Damage": 83000,
+        "Damage": 87000,
         "Cooldown": 3,
         "Unit": {
           "Apprentice Spawn": 8
@@ -6606,7 +6606,7 @@
             {
                 "Price": 30000,
                 "Range": 24,
-                "Damage": 3750,
+                "Damage": 3000,
                 "Burn": 562.5,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
@@ -6615,7 +6615,7 @@
             {
                 "Price": 35000,
                 "Range": 25,
-                "Damage": 4250,
+                "Damage": 3750,
                 "Burn": 637.5,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
@@ -6623,8 +6623,8 @@
             } ,
              {
                 "Price": 40000,
-                "Range": 27,
-                "Damage": 4350,
+                "Range": 35,
+                "Damage": 4000,
                 "Burn": 712,
                 "BurnTime": 2,
                 "Cooldown": 0.25,
