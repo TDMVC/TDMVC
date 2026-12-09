@@ -6678,6 +6678,160 @@
               }
     ]
   },
+  "Frost Plushtrap": {
+        "Type": "Splash Slow",
+        "Image": "rbxassetid://83475745010763",
+        "Rarity": "Secret",
+        "PlacePrice": 3500,
+        "Offset": 0,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 3000,
+                "Cooldown": 3,
+                "Slow": 0.6,
+                "SlowTime": 2
+            },
+            {
+                "Price": 4000,
+                "Range": 22,
+                "Damage": 4500,
+                "Cooldown": 2.7,
+                "Slow": 0.6,
+                "SlowTime": 2
+            },
+            {
+                "Price": 5000,
+                "Range": 24,
+                "Damage": 6000,
+                "Cooldown": 2.5,
+                "Slow": 0.6,
+                "SlowTime": 2
+            },
+            {
+                "Price": 6000,
+                "Range": 25,
+                "Damage": 6000,
+                "Cooldown": 2.5,
+                "Slow": 0.6,
+                "SlowTime": 2
+            }
+        ]
+    },
+    "Winter Soldier Bonnie": {
+        "Type": "Pierce + Stun",
+        "Image": "rbxassetid://124730858766216",
+        "Rarity": "Nightmare",
+        "PlacePrice": 7500,
+        "Offset": 0,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 22,
+                "Damage": 3000,
+                "Cooldown": 2,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 9000,
+                "Range": 24,
+                "Damage": 4000,
+                "Cooldown": 2,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 11000,
+                "Range": 25,
+                "Damage": 5000,
+                "Cooldown": 2,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 14000,
+                "Range": 27,
+                "Damage": 7000,
+                "Cooldown": 2,
+                "Slow": 0,
+                "SlowTime": 0.5
+            }
+        ]
+    },
+    "Old Man Krampus": {
+        "Type": "AOE Slow + Passive",
+        "Image": "rbxassetid://138508234321719",
+        "Rarity": "Apex",
+        "PlacePrice": 10,
+        "Offset": 0,
+        "Max": 100,
+        "Passive": {"Name": "Tidings Of Charcoal", "Description": "Every 3 seconds deals splash damage equal to 15x this units damage in poison. All enemies in range are slowed by 60% and take 15% more damage."},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30000,
+                "Damage": 2000000000,
+                "Cooldown": 0.25,
+                "Slow": 0.4,
+                "SlowTime": 2,
+                "Wither": 1.15,
+                "ShinyWither": 1.15,
+                "WitherTime": 2
+            },
+            {
+                "Price": 22222,
+                "Range": 34,
+                "Damage": 2600,
+                "Cooldown": 0.25,
+                "Slow": 0.4,
+                "SlowTime": 2,
+                "Wither": 1.15,
+                "ShinyWither": 1.15,
+                "WitherTime": 2
+            },
+            {
+                "Price": 33333,
+                "Range": 37,
+                "Damage": 3200,
+                "Cooldown": 0.25,
+                "Slow": 0.4,
+                "SlowTime": 2,
+                "Wither": 1.15,
+                "ShinyWither": 1.15,
+                "WitherTime": 2
+            },
+            {
+                "Price": 44444,
+                "Range": 40,
+                "Damage": 4000,
+                "Cooldown": 0.25,
+                "Slow": 0.4,
+                "SlowTime": 2,
+                "Wither": 1.15,
+                "ShinyWither": 1.15,
+                "WitherTime": 2
+            }
+        ]
+    },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
