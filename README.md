@@ -3619,6 +3619,57 @@
       }
     ]
   },
+    "Jolly NightGuard": {
+    "Type": "Cone AOE Burn",
+    "Image": "rbxassetid://103473538257619",
+    "Rarity": "Secret",
+    "PlacePrice": 25000,
+    "Offset": 0,
+    "Max": 2,
+    "Passive": {
+      "Name": "Burn",
+      "Description": "Burns enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 24,
+        "Damage": 4000,
+        "Burn": 375,
+        "BurnTime": 2,
+        "Cooldown": 1
+      },
+      {
+        "Price": 40000,
+        "Range": 27,
+        "Damage": 5000,
+        "Burn": 375,
+        "BurnTime": 2,
+        "Cooldown": 0.75
+      },
+      {
+        "Price": 50000,
+        "Range": 30,
+        "Damage": 6000,
+        "Burn": 375,
+        "BurnTime": 2,
+        "Cooldown": 0.5
+      },
+      {
+        "Price": 60000,
+        "Range": 33,
+        "Damage": 7000,
+        "Burn": 375,
+        "BurnTime": 2,
+        "Cooldown": 0.5
+      }
+    ]
+  },
   "Nightmare Fredbear": {
     "Type": "Single",
     "Image": "rbxassetid://18978153260",
