@@ -3663,8 +3663,8 @@
       {
         "Price": 60000,
         "Range": 33,
-        "Damage": 7000,
-        "Burn": 375,
+        "Damage": 6250,
+        "Burn": 500,
         "BurnTime": 2,
         "Cooldown": 0.5
       }
