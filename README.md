@@ -6829,7 +6829,7 @@
         "Rarity": "Apex",
         "PlacePrice": 11340,
         "Offset": 0,
-        "Max": 100,
+        "Max": 1,
         "Passive": {"Name": "Tidings Of Charcoal", "Description": "Every 3 seconds deals splash damage equal to 15x this units damage in poison. All enemies in range are slowed by 60% and take 15% more damage."},
         "hitboxOffset": {
             "X": 0,
@@ -6839,7 +6839,7 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 30000,
+                "Range": 30,
                 "Damage": 4500,
                 "Cooldown": 0.5,
                 "Slow": 0.4,
