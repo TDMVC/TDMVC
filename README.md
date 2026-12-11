@@ -2652,7 +2652,7 @@
     ]
   },
   "The Crying Child": {
-        "Type": "Cone AOE Slow",
+        "Type": "Continuous Slow",
         "Image": "rbxassetid://18937271323",
         "Rarity": "Secret",
         "PlacePrice": 800,
@@ -3916,8 +3916,8 @@
       {
         "Price": 25000,
         "Range": 45,
-        "Damage": 800,
-        "Cooldown": 0.2
+        "Damage": 1000,
+        "Cooldown": 0.25
       }
     ]
   },
@@ -6570,12 +6570,12 @@
       {
         "Price": 200000,
         "Range": 30,
-        "Damage": 87000,
+        "Damage": 88500,
         "Cooldown": 3,
         "Unit": {
           "Apprentice Spawn": 8
         },
-        "Health": 75000
+        "Health": 100000
       }
     ]
   },
