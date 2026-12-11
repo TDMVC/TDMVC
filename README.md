@@ -3339,7 +3339,7 @@
     {
       "Price": 0,
       "Range": 25,
-      "Damage": 2500,
+      "Damage": 4000,
       "Poison": 450,
       "PoisonTime": 8,
       "Cooldown": 3
@@ -3347,24 +3347,24 @@
     {
       "Price": 20000,
       "Range": 27,
-      "Damage": 5000,
-      "Poison": 500,
+      "Damage": 7500,
+      "Poison": 750,
       "PoisonTime": 8,
       "Cooldown": 3
     },
     {
       "Price": 25000,
       "Range": 29,
-      "Damage": 7500,
-      "Poison": 650,
+      "Damage": 10000,
+      "Poison": 900,
       "PoisonTime": 8,
       "Cooldown": 3
     },
     {
       "Price": 30000,
       "Range": 32,
-      "Damage": 10000,
-      "Poison": 700,
+      "Damage": 12500,
+      "Poison": 1250,
       "PoisonTime": 8,
       "Cooldown": 2.5
     }
@@ -4430,7 +4430,7 @@
         "Range": 16,
         "Damage": 275,
         "Cooldown": 0.25,
-        "ChargeLength": 2.5,
+        "ChargeLength": 20,
         "RechargeLength": 5,
         "Slow": 0.5,
         "SlowTime": 1
@@ -4440,7 +4440,7 @@
         "Range": 20,
         "Damage": 350,
         "Cooldown": 0.25,
-        "ChargeLength": 2.5,
+        "ChargeLength": 20,
         "RechargeLength": 5,
         "Slow": 0.3,
         "SlowTime": 1
@@ -4450,7 +4450,7 @@
         "Range": 25,
         "Damage": 435,
         "Cooldown": 0.25,
-        "ChargeLength": 2.5,
+        "ChargeLength": 20,
         "RechargeLength": 5,
         "Slow": 0.25,
         "SlowTime": 1
@@ -4460,7 +4460,7 @@
         "Range": 30,
         "Damage": 525,
         "Cooldown": 0.25,
-        "ChargeLength": 2,
+        "ChargeLength": 20,
         "RechargeLength": 5,
         "Slow": 0.15,
         "SlowTime": 1
@@ -4470,7 +4470,7 @@
         "Range": 35,
         "Damage": 1000,
         "Cooldown": 0.25,
-        "ChargeLength": 2,
+        "ChargeLength": 60,
         "RechargeLength": 5,
         "Slow": 0.08,
         "SlowTime": 1
