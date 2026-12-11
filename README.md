@@ -809,26 +809,26 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 15,
+                "Range": 17,
                 "Damage": 4000,
                 "Cooldown": 3
             },
             {
                 "Price": 54000,
-                "Range": 17,
+                "Range": 19,
                 "Damage": 4000,
                 "Cooldown": 2
             },
             {
                 "Price": 62000,
-                "Range": 18,
+                "Range": 20,
                 "Damage": 5000,
                 "Cooldown": 2
             },
             {
                 "Price": 88000,
-                "Range": 20,
-                "Damage": 4500,
+                "Range": 28,
+                "Damage": 6000,
                 "Cooldown": 1
             }
         ]
@@ -908,13 +908,13 @@
                 "Price": 20000,
                 "Range": 30,
                 "Damage": 9000,
-                "Cooldown": 3
+                "Cooldown": 2.5
             },
            {
                 "Price": 25000,
                 "Range": 33,
                 "Damage": 12000,
-                "Cooldown": 3
+                "Cooldown": 2.25
             }
         ]
     },
@@ -1362,26 +1362,26 @@
       {
         "Price": 0,
         "Range": 25,
-        "Damage": 1250,
+        "Damage": 1500,
         "Cooldown": 3
       },
       {
         "Price": 20000,
         "Range": 25,
-        "Damage": 1500,
-        "Cooldown": 3
+        "Damage": 2000,
+        "Cooldown": 2.5
       },
       {
         "Price": 25000,
         "Range": 30,
-        "Damage": 2450,
-        "Cooldown": 2.5
+        "Damage": 2750,
+        "Cooldown": 2
       },
       {
         "Price": 30000,
         "Range": 35,
-        "Damage": 3500,
-        "Cooldown": 2
+        "Damage": 4000,
+        "Cooldown": 1.5
       }
     ]
   },
@@ -4171,25 +4171,25 @@
       {
         "Price": 0,
         "Range": 16,
-        "Damage": 1100,
+        "Damage": 2000,
         "Cooldown": 2
       },
       {
         "Price": 15000,
         "Range": 18,
-        "Damage": 1600,
+        "Damage": 2500,
         "Cooldown": 1.5
       },
       {
         "Price": 17000,
         "Range": 20,
-        "Damage": 1800,
+        "Damage": 3000,
         "Cooldown": 1.5
       },
       {
         "Price": 22000,
         "Range": 22,
-        "Damage": 2200,
+        "Damage": 4750,
         "Cooldown": 1
       }
     ]
@@ -4932,7 +4932,7 @@
         "Type": "Cone AOE",
         "Image": "rbxassetid://100372638867635",
         "Rarity": "Secret",
-        "PlacePrice": 12500,
+        "PlacePrice": 4000,
         "Offset": 0.7,
         "Max": 2,
         "hitboxOffset": {
@@ -4948,28 +4948,28 @@
                 "Cooldown": 1.5
             },
             {
-                "Price": 8000,
+                "Price": 4000,
                 "Range": 20,
                 "Damage": 2000,
                 "Cooldown": 1.5
             },
             {
-                "Price": 10000,
+                "Price": 5500,
                 "Range": 20,
-                "Damage": 3500,
+                "Damage": 3250,
                 "Cooldown": 1
             },
             {
-                "Price": 12500,
+                "Price": 7500,
                 "Range": 25,
-                "Damage": 5000,
+                "Damage": 4000,
                 "Cooldown": 1
             },
             {
-                "Price": 15000,
+                "Price": 10000,
                 "Range": 30,
-                "Damage": 7000,
-                "Cooldown": 1
+                "Damage": 5000,
+                "Cooldown": 0.9
             }
         ]
     },
