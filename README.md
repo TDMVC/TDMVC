@@ -2009,28 +2009,28 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 15,
+        "Range": 20,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.07
       },
       {
         "Price": 1700,
-        "Range": 15,
+        "Range": 20,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.13
       },
       {
         "Price": 2200,
-        "Range": 15,
+        "Range": 20,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.19
       },
       {
         "Price": 2500,
-        "Range": 15,
+        "Range": 20,
         "Damage": 0,
         "Cooldown": 1,
         "DamageBoost": 1.25
@@ -2077,8 +2077,8 @@
       {
         "Price": 2500,
         "Range": 25,
-        "Damage": 150,
-        "Cooldown": 0.1
+        "Damage": 375,
+        "Cooldown": 0.25
       }
     ]
   },
@@ -5247,7 +5247,7 @@
         "PlacePrice": 8000,
         "Offset": 0,
         "Max": 3,
-        "Passive": {"Name": "Beartrap", "Description": "Spawns Beartraps that last forever until an enemy steps on them (300 max)"},
+        "Passive": {"Name": "Beartrap", "Description": "Spawns Beartraps that last forever until an enemy steps on them (30 max each)"},
         "NoEnemyAttack": true,
         "hitboxOffset": {
             "X": 0,
@@ -5264,19 +5264,19 @@
             {
                 "Price": 10000,
                 "Range": 20,
-                "Damage": 4000,
+                "Damage": 5000,
                 "Cooldown": 4.4
             },
             {
                 "Price": 12000,
                 "Range": 20,
-                "Damage": 5000,
+                "Damage": 6500,
                 "Cooldown": 4.2
             },
             {
                 "Price": 14000,
                 "Range": 20,
-                "Damage": 6000,
+                "Damage": 12500,
                 "Cooldown": 4
             }
         ]
@@ -5361,9 +5361,9 @@
             },
             {
                 "Price": 25000,
-                "Range": 22,
+                "Range": 25,
                 "Damage": 3000,
-                "Cooldown": 1
+                "Cooldown": 0.8
             }
         ]
     },
@@ -5383,28 +5383,28 @@
          "Upgrades": [
             {
                 "Price": 0,
-                "Range": 20,
+                "Range": 25,
                 "Damage": 0,
                 "Cooldown": 1,
                 "CooldownBoost": 1.28
             },
             {
                 "Price": 1200,
-                "Range": 20,
+                "Range": 25,
                 "Damage": 0,
                 "Cooldown": 1,
                 "CooldownBoost": 1.3
             },
             {
                 "Price": 1600,
-                "Range": 20,
+                "Range": 25,
                 "Damage": 0,
                 "Cooldown": 1,
                 "CooldownBoost": 1.35
             },
             {
                 "Price": 2000,
-                "Range": 20,
+                "Range": 25,
                 "Damage": 0,
                 "Cooldown": 1,
                 "CooldownBoost": 1.5
