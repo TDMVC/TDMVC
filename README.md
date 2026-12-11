@@ -4430,7 +4430,7 @@
         "Range": 16,
         "Damage": 275,
         "Cooldown": 0.25,
-        "ChargeLength": 20,
+        "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.5,
         "SlowTime": 1
@@ -4440,7 +4440,7 @@
         "Range": 20,
         "Damage": 350,
         "Cooldown": 0.25,
-        "ChargeLength": 20,
+        "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.3,
         "SlowTime": 1
@@ -4450,7 +4450,7 @@
         "Range": 25,
         "Damage": 435,
         "Cooldown": 0.25,
-        "ChargeLength": 20,
+        "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.25,
         "SlowTime": 1
@@ -4460,7 +4460,7 @@
         "Range": 30,
         "Damage": 525,
         "Cooldown": 0.25,
-        "ChargeLength": 20,
+        "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.15,
         "SlowTime": 1
@@ -4470,7 +4470,7 @@
         "Range": 35,
         "Damage": 1000,
         "Cooldown": 0.25,
-        "ChargeLength": 60,
+        "ChargeLength": 2,
         "RechargeLength": 5,
         "Slow": 0.08,
         "SlowTime": 1
