@@ -1680,7 +1680,7 @@
       {
         "Price": 66666,
         "Range": 42,
-        "Damage": 3750,
+        "Damage": 5250,
         "Cooldown": 0.5,
         "Wither": 1.2,
         "ShinyWither": 1.2,
@@ -2414,19 +2414,19 @@
       {
         "Price": 25000,
         "Range": 23,
-        "Damage": 9879,
+        "Damage": 11000,
         "Cooldown": 3.7
       },
       {
         "Price": 30000,
         "Range": 26,
-        "Damage": 11000,
+        "Damage": 15000,
         "Cooldown": 3.3
       },
       {
-        "Price": 40000,
-        "Range": 30,
-        "Damage": 15000,
+        "Price": 80000,
+        "Range": 35,
+        "Damage": 30000,
         "Cooldown": 3
       }
     ]
@@ -2532,7 +2532,7 @@
       {
         "Price": 0,
         "Range": 35,
-        "Damage": 500,
+        "Damage": 750,
         "Cooldown": 0.25,
         "Wither": 2.5,
         "ShinyWither": 3.5,
@@ -2541,7 +2541,7 @@
       {
         "Price": 40000,
         "Range": 35,
-        "Damage": 750,
+        "Damage": 1500,
         "Cooldown": 0.25,
         "Wither": 2.5,
         "ShinyWither": 3.5,
@@ -2550,7 +2550,7 @@
       {
         "Price": 50000,
         "Range": 35,
-        "Damage": 1000,
+        "Damage": 1750,
         "Cooldown": 0.25,
         "Wither": 2.5,
         "ShinyWither": 3.5,
@@ -2559,7 +2559,7 @@
       {
         "Price": 60000,
         "Range": 45,
-        "Damage": 1625,
+        "Damage": 2250,
         "Cooldown": 0.25,
         "Wither": 2.5,
         "ShinyWither": 3.5,
@@ -3663,7 +3663,7 @@
       {
         "Price": 60000,
         "Range": 33,
-        "Damage": 6250,
+        "Damage": 5000,
         "Burn": 500,
         "BurnTime": 2,
         "Cooldown": 0.5
