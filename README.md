@@ -3340,19 +3340,25 @@
       "Price": 0,
       "Range": 25,
       "Damage": 8000,
-      "Cooldown": 3
+      "Cooldown": 3,
+      "Slow": 0,
+      "SlowTime": 0.5
     },
     {
       "Price": 20000,
       "Range": 27,
       "Damage": 15000,
-      "Cooldown": 3
+      "Cooldown": 3,
+      "Slow": 0,
+      "SlowTime": 0.5
     },
     {
       "Price": 25000,
       "Range": 29,
       "Damage": 20000,
-      "Cooldown": 3
+      "Cooldown": 3,
+      "Slow": 0,
+      "SlowTime": 0.5
     },
     {
       "Price": 30000,
