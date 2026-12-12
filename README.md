@@ -3320,7 +3320,7 @@
     ]
   },
 "Nightmare Mangle": {
-  "Type": "AOE Poison",
+  "Type": "AOE",
   "Image": "rbxassetid://18977428026",
   "Rarity": "Nightmare",
   "PlacePrice": 20000,
