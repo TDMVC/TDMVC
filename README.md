@@ -6830,7 +6830,7 @@
         "PlacePrice": 11340,
         "Offset": 0,
         "Max": 1,
-        "Passive": {"Name": "Tidings Of Charcoal", "Description": "Withered, Slow, Anti-Regeneration. (WIP)"},
+        "Passive": {"Name": "Tidings Of Charcoal", "Description": "Withered, Slow, Anti-Regeneration."},
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -6851,7 +6851,7 @@
             {
                 "Price": 22222,
                 "Range": 34,
-                "Damage": 10500,
+                "Damage": 13500,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
@@ -6862,7 +6862,7 @@
             {
                 "Price": 33333,
                 "Range": 37,
-                "Damage": 14500,
+                "Damage": 16500,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
@@ -6873,7 +6873,7 @@
             {
                 "Price": 44444,
                 "Range": 40,
-                "Damage": 17500,
+                "Damage": 20000,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
