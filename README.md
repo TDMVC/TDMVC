@@ -6851,7 +6851,7 @@
             {
                 "Price": 22222,
                 "Range": 34,
-                "Damage": 13500,
+                "Damage": 10000,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
@@ -6862,7 +6862,7 @@
             {
                 "Price": 33333,
                 "Range": 37,
-                "Damage": 16500,
+                "Damage": 12500,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
@@ -6873,7 +6873,7 @@
             {
                 "Price": 44444,
                 "Range": 40,
-                "Damage": 20000,
+                "Damage": 15000,
                 "Cooldown": 0.5,
                 "Slow": 0.5,
                 "SlowTime": 2,
