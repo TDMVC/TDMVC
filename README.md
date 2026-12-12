@@ -3325,10 +3325,10 @@
   "Rarity": "Nightmare",
   "PlacePrice": 20000,
   "Offset": -1,
-  "Max": 2,
+  "Max": 1,
   "Passive": {
-    "Name": "Poison",
-    "Description": "Deals 200% damage in poison over 8 seconds"
+    "Name": "Static Box Cry",
+    "Description": "Stuns enemies on attack."
   },
   "hitboxOffset": {
     "X": 0,
@@ -3339,34 +3339,28 @@
     {
       "Price": 0,
       "Range": 25,
-      "Damage": 4000,
-      "Poison": 450,
-      "PoisonTime": 8,
+      "Damage": 8000,
       "Cooldown": 3
     },
     {
       "Price": 20000,
       "Range": 27,
-      "Damage": 7500,
-      "Poison": 750,
-      "PoisonTime": 8,
+      "Damage": 15000,
       "Cooldown": 3
     },
     {
       "Price": 25000,
       "Range": 29,
-      "Damage": 10000,
-      "Poison": 900,
-      "PoisonTime": 8,
+      "Damage": 20000,
       "Cooldown": 3
     },
     {
       "Price": 30000,
       "Range": 32,
-      "Damage": 12500,
-      "Poison": 1250,
-      "PoisonTime": 8,
-      "Cooldown": 2.5
+      "Damage": 27500,
+      "Cooldown": 2.5,
+      "Slow": 0,
+      "SlowTime": 0.5
     }
   ]
 },
