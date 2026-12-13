@@ -4138,21 +4138,21 @@
         "Range": 25,
         "Damage": 0,
         "Cooldown": 4,
-        "DamageBoost": 1.15
+        "DamageBoost": 1.2
       },
       {
         "Price": 2000,
         "Range": 25,
         "Damage": 0,
         "Cooldown": 4,
-        "DamageBoost": 1.22
+        "DamageBoost": 1.3
       },
       {
         "Price": 2500,
         "Range": 25,
         "Damage": 0,
         "Cooldown": 4,
-        "DamageBoost": 1.32
+        "DamageBoost": 1.35
       }
     ]
   },
@@ -6618,7 +6618,7 @@
         "Range": 25,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.34735
+        "DamageBoost": 1.4
       }
     ]
   },
