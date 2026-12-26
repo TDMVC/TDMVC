@@ -6935,6 +6935,67 @@
             }
         ]
     },
+      "Icy Captain Foxy": {
+        "Type": "Freez + Cone AOE",
+        "Image": "rbxassetid://119931000495521",
+        "Rarity": "Nightmare",
+        "PlacePrice": 1250,
+        "Offset": 0,
+        "Max": 1,
+        "Passive": {"Name": "Burn", "Description": "Burns enemies"},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 2000,
+                "Burn": 300,
+                "BurnTime": 2,
+                "Cooldown": 0.25,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 25000,
+                "Range": 22,
+                "Damage": 2500,
+                "Burn": 375,
+                "BurnTime": 2,
+                "Cooldown": 0.25,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 30000,
+                "Range": 24,
+                "Damage": 3000,
+                "Burn": 562.5,
+                "BurnTime": 2,
+                "Cooldown": 0.25,
+                "ChargeTime": 2
+            },
+            {
+                "Price": 35000,
+                "Range": 25,
+                "Damage": 3350,
+                "Burn": 637.5,
+                "BurnTime": 2,
+                "Cooldown": 0.25,
+                "ChargeTime": 2
+            } ,
+             {
+                "Price": 40000,
+                "Range": 30,
+                "Damage": 3800,
+                "Burn": 712,
+                "BurnTime": 2,
+                "Cooldown": 0.25,
+                "ChargeTime": 2
+            }
+        ]
+    },
   "Happy Snowman": {
     "Type": "Support",
     "Image": "rbxassetid://94940168581588",
