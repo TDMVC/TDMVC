@@ -6936,7 +6936,7 @@
         ]
     },
       "Icy Captain Foxy": {
-        "Type": "Freez + Cone AOE",
+        "Type": "Freeze + Cone AOE",
         "Image": "rbxassetid://119931000495521",
         "Rarity": "Nightmare",
         "PlacePrice": 1250,
@@ -6952,47 +6952,42 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 2000,
-                "Burn": 300,
+                "Damage": 3000,
+                "Burn": 1000,
                 "BurnTime": 2,
-                "Cooldown": 0.25,
-                "ChargeTime": 2
+                "Cooldown": 0.25
             },
             {
                 "Price": 25000,
                 "Range": 22,
-                "Damage": 2500,
-                "Burn": 375,
+                "Damage": 3500,
+                "Burn": 1000,
                 "BurnTime": 2,
-                "Cooldown": 0.25,
-                "ChargeTime": 2
+                "Cooldown": 0.25
             },
             {
                 "Price": 30000,
                 "Range": 24,
-                "Damage": 3000,
-                "Burn": 562.5,
+                "Damage": 4000,
+                "Burn": 1000,
                 "BurnTime": 2,
-                "Cooldown": 0.25,
-                "ChargeTime": 2
+                "Cooldown": 0.25
             },
             {
                 "Price": 35000,
                 "Range": 25,
-                "Damage": 3350,
-                "Burn": 637.5,
+                "Damage": 4500,
+                "Burn": 1000,
                 "BurnTime": 2,
-                "Cooldown": 0.25,
-                "ChargeTime": 2
+                "Cooldown": 0.25
             } ,
              {
                 "Price": 40000,
                 "Range": 30,
-                "Damage": 3800,
-                "Burn": 712,
+                "Damage": 5000,
+                "Burn": 1000,
                 "BurnTime": 2,
-                "Cooldown": 0.25,
-                "ChargeTime": 2
+                "Cooldown": 0.25
             }
         ]
     },
