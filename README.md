@@ -6939,7 +6939,7 @@
         "Type": "Freeze + Cone AOE",
         "Image": "rbxassetid://119931000495521",
         "Rarity": "Nightmare",
-        "PlacePrice": 1250,
+        "PlacePrice": 17500,
         "Offset": 0,
         "Max": 1,
         "Passive": {"Name": "Burn", "Description": "Burns enemies"},
