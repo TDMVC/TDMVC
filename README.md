@@ -6021,6 +6021,63 @@
             }
         ]
     },
+    "Frozen Time Reindeer Bonnie": {
+        "Type": "Continuous/stun/slow/splash",
+        "Image": "rbxassetid://113312416091315",
+        "Rarity": "Limited",
+         "PlacePrice": 14500,
+        "Offset": 0,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 350,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 20000,
+                "Range": 22,
+                "Damage": 500,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 30000,
+                "Range": 25,
+                "Damage": 600,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 40000,
+                "Range": 30,
+                "Damage": 750,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 30000,
+                "Range": 25,
+                "Damage": 600,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 30000,
+                "Range": 25,
+                "Damage": 600,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 40000,
+                "Range": 30,
+                "Damage": 750,
+                "Cooldown": 0.25
+            }
+        ]
+    },
     "Jolly Shadow Bonnie": {
         "Type": "AOE",
         "Image": "rbxassetid://89683904091075",
@@ -6342,45 +6399,6 @@
             }
         ]
     },
-    "FrostKing Foxy": {
-    "Type": "Single",
-    "Image": "rbxassetid://132241061239126",
-    "Rarity": "Apex",
-    "PlacePrice": 300,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 20,
-        "Cooldown": 1.01
-      },
-      {
-        "Price": 500,
-        "Range": 12,
-        "Damage": 25,
-        "Cooldown": 1
-      },
-      {
-        "Price": 750,
-        "Range": 14,
-        "Damage": 30,
-        "Cooldown": 1
-      },
-      {
-        "Price": 1250,
-        "Range": 15,
-        "Damage": 30,
-        "Cooldown": 0.75
-      }
-    ]
-  },
   "Witch Toy Chica": {
     "Type": "Poison",
     "Image": "rbxassetid://18363391561",
@@ -6432,49 +6450,6 @@
       }
     ]
  },
-"Mad Snowman": {
-    "Type": "Support",
-    "Image": "rbxassetid://139272703294301",
-    "Rarity": "Secret",
-    "PlacePrice": 0,
-    "Max": 2,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "NoEnemyAttack": true,
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 25,
-        "Damage": 25,
-        "Cooldown": 4,
-        "DamageBoost": 1.2
-      },
-      {
-        "Price": 1500,
-        "Range": 25,
-        "Damage": 0,
-        "Cooldown": 4,
-        "DamageBoost": 1.25
-      },
-      {
-        "Price": 2000,
-        "Range": 25,
-        "Damage": 0,
-        "Cooldown": 4,
-        "DamageBoost": 1.27
-      },
-      {
-        "Price": 2500,
-        "Range": 25,
-        "Damage": 0,
-        "Cooldown": 4,
-        "DamageBoost": 1.35
-      }
-    ]
-  },
   "Frostbite Freddy": {
         "Type": "Pierce Spread + Slow",
         "Image": "rbxassetid://105411536427656",
