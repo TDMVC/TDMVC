@@ -6022,7 +6022,7 @@
         ]
     },
     "Frozen Time Reindeer Bonnie": {
-        "Type": "Continuous/stun/slow/splash",
+        "Type": "Continuous, Stun, Slow and Splash.",
         "Image": "rbxassetid://113312416091315",
         "Rarity": "Limited",
          "PlacePrice": 14500,
@@ -6037,44 +6037,44 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 350,
-                "Cooldown": 0.25
+                "Damage": 10000,
+                "Cooldown": 4
             },
             {
                 "Price": 20000,
                 "Range": 22,
-                "Damage": 500,
-                "Cooldown": 0.25
+                "Damage": 25000,
+                "Cooldown": 4
             },
             {
                 "Price": 30000,
                 "Range": 25,
-                "Damage": 600,
-                "Cooldown": 0.25
+                "Damage": 35000,
+                "Cooldown": 4
             },
             {
                 "Price": 40000,
                 "Range": 30,
-                "Damage": 750,
-                "Cooldown": 0.25
+                "Damage": 50000,
+                "Cooldown": 4
             },
             {
                 "Price": 30000,
                 "Range": 25,
-                "Damage": 600,
-                "Cooldown": 0.25
+                "Damage": 75000,
+                "Cooldown": 4
             },
             {
                 "Price": 30000,
                 "Range": 25,
-                "Damage": 600,
-                "Cooldown": 0.25
+                "Damage": 100000,
+                "Cooldown": 4
             },
             {
                 "Price": 40000,
                 "Range": 30,
-                "Damage": 750,
-                "Cooldown": 0.25
+                "Damage": 200000,
+                "Cooldown": 4
             }
         ]
     },
